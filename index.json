@@ -1225,6 +1225,20 @@
    }
   },
   {
+   "id": "ezekiel",
+   "title": "Ezekiel",
+   "of": 48,
+   "chapters": [
+    {
+     "n": 2,
+     "seconds": 100.93,
+     "bytes": 308586,
+     "sha256": "b3757cde8d4249ffd5683d8247786d91bf635febc21c91600535d100d209c383",
+     "reads_sha256": "18820eaca44d5419c18b1e8208b2ffe1609e1c2be13b6b2376785356bf153240"
+    }
+   ]
+  },
+  {
    "id": "proverbs",
    "title": "Proverbs",
    "of": 31,
@@ -1410,8 +1424,81 @@
      "bytes": 493654,
      "sha256": "41d9966800636ea188e8af0627934c0bc242d31ebf141fc94963fc9950260847",
      "reads_sha256": "0f6e1d8bcb8ec44dcbfd69b3194484abbef15a223926fb885ec3997bd580d131"
+    },
+    {
+     "n": 27,
+     "seconds": 172.36,
+     "bytes": 512508,
+     "sha256": "8418ae6401289d78cc42addd9d7f0885994dde763f71ad5c64a5929a8f62798b",
+     "reads_sha256": "6a367ec42caa6dc95e3efd19e5df2bc8ed2208f55a498657646aa3ef64565f04"
+    },
+    {
+     "n": 28,
+     "seconds": 198.22,
+     "bytes": 596065,
+     "sha256": "1dbf3670e9e84a17b1c4633dbe51c9af1649dd6802b1d02ea02affc700998a79",
+     "reads_sha256": "8243999839e8dc77bbf1187e3f491efd4ce1509c82b36867655b3052f3ea43e2"
+    },
+    {
+     "n": 29,
+     "seconds": 175.46,
+     "bytes": 522178,
+     "sha256": "43fc1ec23d193b64b24e34ab613763f45fe502369465c122edf6c2b597d91555",
+     "reads_sha256": "c24ba3c2db28450a708528b7a3da61dc5f9ccf69799fef2544d4f7c45256a9dd"
+    },
+    {
+     "n": 30,
+     "seconds": 231.34,
+     "bytes": 688569,
+     "sha256": "f9f9476fa3c2de97c040b324d39e5948630eac673fe3ba0d9160d1f1cdfe4a61",
+     "reads_sha256": "3ea903b192b71f7fbb527f4b263b9b10f775b1db2ef1b9dde743c9dbcf75b967"
+    },
+    {
+     "n": 31,
+     "seconds": 174.64,
+     "bytes": 512463,
+     "sha256": "10e95afc0ef249e9d666e41b83b4f17b7fd74f28f37e2f1b5b47afb0c035358c",
+     "reads_sha256": "e38e95ef7313e970edb3ac712a65cc1944804f04dcb6188e6ecac8d42461c605"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 5678.226,
+    "bytes": 15519736,
+    "sha256": "033b5f756901a14c921e86b85f5fdd99c10a7f1e8a711d0bb8eaa2a7f981e47e",
+    "from": [
+     0,
+     199.601,
+     320.61,
+     517.684,
+     674.006,
+     808.608,
+     1020.738,
+     1174.841,
+     1388.073,
+     1494.067,
+     1697.029,
+     1901.941,
+     2084.458,
+     2247.675,
+     2468.514,
+     2676.408,
+     2880.569,
+     3065.838,
+     3212.737,
+     3400.052,
+     3581.776,
+     3777.279,
+     3953.245,
+     4164.543,
+     4378.158,
+     4559.273,
+     4726.201,
+     4898.565,
+     5096.784,
+     5272.242,
+     5503.587
+    ]
+   }
   },
   {
    "id": "lamentations",
