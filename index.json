@@ -1010,13 +1010,53 @@
    "of": 5,
    "chapters": [
     {
+     "n": 1,
+     "seconds": 279.89,
+     "bytes": 873081,
+     "sha256": "2724d3094368667ecec5b7fd974353d353842e06b7e4906228c68d5d5720118a",
+     "reads_sha256": "69b2c968ea363a8888c677478167ca2a5135d19628371793ea2fa2f786380b2b"
+    },
+    {
+     "n": 2,
+     "seconds": 304.26,
+     "bytes": 953142,
+     "sha256": "09438f2b27e9d1fabaef4494abc42a95ae519b5195798817d4cc2f11e135c106",
+     "reads_sha256": "ca737882e5c25f923754af50b708e40cf0f1333beaf17b2f76403f3952c2f104"
+    },
+    {
+     "n": 3,
+     "seconds": 309.66,
+     "bytes": 930222,
+     "sha256": "39d48747caa33c522d856a35c8a580042b83b223734c64f815b85f5dce574afc",
+     "reads_sha256": "f721b1b22a840950995eaa3bd52a781012d81e23c6aaf17ae783c8424d339bd3"
+    },
+    {
      "n": 4,
      "seconds": 206.96,
      "bytes": 635048,
      "sha256": "47e1b815d1d376158302498197d46422d1e85873203085001eebcbb29d97465a",
      "reads_sha256": "dfac88ca2ef35ad396ed58f19612f4feb662760ea67c4d241cc07ab3189d3f3a"
+    },
+    {
+     "n": 5,
+     "seconds": 118.31,
+     "bytes": 356431,
+     "sha256": "f066d08e24e3fd0989be68250a9f0bb5da78e9ea06169d5d783dcbaec31ca437",
+     "reads_sha256": "b1fb5e32433a067d12d17096371fe5a2cb12ceb0d094180374a993b62f90cb8e"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 1219.071,
+    "bytes": 3466843,
+    "sha256": "4c0f233df246672da926008c27892c640934d544f9242b337c037628536d9a37",
+    "from": [
+     0,
+     279.895,
+     584.152,
+     893.809,
+     1100.765
+    ]
+   }
   }
  ]
 }
