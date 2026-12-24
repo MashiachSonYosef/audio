@@ -43,6 +43,12 @@ const $=(i)=>document.getElementById(i),a=$("a"),KEEP="fh-audio-v1";let books=[]
 const store={get(){try{return JSON.parse(localStorage.getItem("fh.audio"))}catch{return null}},set(v){try{localStorage.setItem("fh.audio",JSON.stringify(v))}catch{}}};
 const clock=(s)=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s%60).padStart(2,"0")};
 const url=(c,e)=>`${c.book.id}/${String(c.n).padStart(3,"0")}.${e}`,name=(c)=>`${c.book.title} ${c.n}`,kept=async(u)=>{try{return await (await caches.open(KEEP)).match(u)}catch{return null}};
+// THE NEXT CHAPTER IS IN HAND BEFORE THIS ONE ENDS, and takes over in the same breath: with the screen locked a phone lets a page
+// go on sounding, and lets nothing start again after a silence in which the page went to look for a file
+let ahead=null;const after=()=>flat[flat.indexOf(cur)+1];
+const reach=async()=>{const c=after();if(!c||ahead&&ahead.c===c)return;const mine=ahead={c,src:null,doc:null,at:Date.now()};const get=async(u)=>{const x=await kept(u)||await fetch(u);if(!x.ok)throw 0;return x};
+ try{const [w,j]=await Promise.all([get(url(c,"webm")).then((x)=>x.blob()),get(url(c,"json")).then((x)=>x.json())]);if(ahead===mine){mine.src=URL.createObjectURL(w);mine.doc=j}}catch{setTimeout(()=>{if(ahead===mine)ahead=null},4000)}};
+const over=()=>{const x=ahead;if(!x||!x.src||x.c!==after())return false;turn++;ahead=null;const old=blob;blob=x.src;cur=x.c;doc=x.doc;line=null;a.volume=1;a.src=blob;a.play().catch(()=>{$("msg").textContent="It did not start. Press play again."});if(old)URL.revokeObjectURL(old);$("msg").textContent="";$("bar").max=Math.round(cur.book.seconds);media();paint();return true};
 const load=async(c,at,play=true)=>{const my=++turn;cur=c;doc=null;$("msg").textContent="";$("where").textContent=name(c);$("say").textContent="";
  const b=c.book;$("bar").max=Math.round(b.seconds);
  let src=url(c,"webm");const k=await kept(src);if(my!==turn)return;if(blob){URL.revokeObjectURL(blob);blob=null}if(k){blob=URL.createObjectURL(await k.blob());if(my!==turn)return;src=blob}
@@ -58,7 +64,7 @@ const PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.400v16H
  if(doc){const v=[...doc.verses].reverse().find((x)=>x.t<=t+.05)||doc.verses[0];if(line!==v){line=v;$("where").textContent=`${cur.book.title} ${v.l}`;const s=document.createElement("span");s.append(...v.p.map((p)=>{const i=document.createElement("i");i.textContent=p[2]+" ";return i}));$("say").replaceChildren(s);$("say").scrollTop=0}[...$("say").querySelectorAll("i")].forEach((i,k)=>i.classList.toggle("on",t>=v.p[k][0]-.05&&t<=v.p[k][1]+.35))}};
 const face=()=>{const on=!a.paused;$("stop").innerHTML=on?PAUSE:PLAY;$("stop").setAttribute("aria-label",on?"Pause":"Play");if("mediaSession" in navigator)navigator.mediaSession.playbackState=on?"playing":"paused"};
 const save=()=>{if(cur)store.set({b:cur.book.id,n:cur.n,t:Math.floor(a.currentTime||0)})};
-a.addEventListener("timeupdate",()=>{paint();if(Math.floor(a.currentTime)%5===0)save()});a.addEventListener("play",face);a.addEventListener("pause",()=>{face();save()});a.addEventListener("ended",()=>step(1));
+a.addEventListener("timeupdate",()=>{const rest=a.duration-a.currentTime;if(!a.paused&&rest<150)reach();if(!a.paused&&rest<.3&&over())return;paint();if(Math.floor(a.currentTime)%5===0)save()});a.addEventListener("play",face);a.addEventListener("pause",()=>{face();save()});a.addEventListener("ended",()=>{if(!over())step(1)});
 a.addEventListener("error",()=>{if(a.src)$("msg").textContent="This chapter did not load. No signal? Press play to try again."});
 $("say").onclick=$("stop").onclick=()=>{if(a.paused){if(a.error)load(cur,a.currentTime);else a.play().catch(()=>{})}else a.pause()};
 $("shut").onclick=()=>{$("p").hidden=true;draw()};$("back").onclick=()=>a.currentTime>8?(a.currentTime=0):step(-1);$("next").onclick=()=>step(1);$("f30").onclick=()=>{a.currentTime=Math.min((a.duration||1)-.3,a.currentTime+30)};$("b30").onclick=()=>{a.currentTime=Math.max(0,a.currentTime-30)};
