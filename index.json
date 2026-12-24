@@ -4451,6 +4451,139 @@
      "bytes": 323728,
      "sha256": "94bcb653cf8e3d7ff7aef8c6d6e9e90003b7575d44ce096c85969edcdd228545",
      "reads_sha256": "6e2f218fef71e7658aa7baf023706710b5c88bdaf9a897502680a0571933350a"
+    },
+    {
+     "n": 4,
+     "seconds": 124.5,
+     "bytes": 379019,
+     "sha256": "1bd7e647fb0bfbab3b31309f288f3caf55b52404638c73c959015fb966d45373",
+     "reads_sha256": "fcc088eb9b45fba17c9fd6a96d8b93776b6ad383bfb70c677d7f0986a3592dca"
+    },
+    {
+     "n": 5,
+     "seconds": 112.02,
+     "bytes": 342992,
+     "sha256": "1914705d1b3979b6dab59555eb5a9b39dc49b2a5f0f31cf6b6ab27e51f072cd3",
+     "reads_sha256": "f2618bc1c8b40cee1d00d68306a5219869f4418cc49c8eb3cea7e8b323614fe5"
+    },
+    {
+     "n": 6,
+     "seconds": 147.07,
+     "bytes": 451194,
+     "sha256": "d230b683db70d4eb6caf911e25e339aa8bc36ca4e64cd6a4d7cf5253f0c1368e",
+     "reads_sha256": "4b86a0099d514a0c926671ce63e3cbc5c0bc4660c565e0d685a533677a2a1ffb"
+    },
+    {
+     "n": 7,
+     "seconds": 127.88,
+     "bytes": 390606,
+     "sha256": "1a0ea75d456df9851458fdcdb986e309cb78cbe07e22d7b626fa63ebd7784016",
+     "reads_sha256": "b07e0ce63ca1be2d11c7275c3d245c3ad39ee20da7b415705ca83425a3c0b802"
+    },
+    {
+     "n": 8,
+     "seconds": 243.81,
+     "bytes": 752968,
+     "sha256": "8768fbb29f223bcc24872093aa3c3707f989f9198aed5d006d812a6cdbf62d03",
+     "reads_sha256": "f134875218d8498bee58e306dbf0af5d51540a2f0673d93cdbc323cdfd229836"
+    },
+    {
+     "n": 9,
+     "seconds": 180.39,
+     "bytes": 557252,
+     "sha256": "424de9933bb514ce9e082dbbdf39be12541b96b1e0ab8f623668ba3a0be5c22c",
+     "reads_sha256": "a73b3696e48209bc5c60b2a7452aa68240bff6a4ada7efa123504b54d19fcd22"
+    },
+    {
+     "n": 10,
+     "seconds": 131.26,
+     "bytes": 404326,
+     "sha256": "f700c5adf2a406220ea684adc2343b0b091eb56ab64538a2227ae89c344aca8b",
+     "reads_sha256": "5a6753f35bec21c8c6a11ba965423a77c91f9b5a2c4b9bbac0695a14a081fbe6"
+    },
+    {
+     "n": 11,
+     "seconds": 179.57,
+     "bytes": 553798,
+     "sha256": "1d966aee51c8a64beaaf6b4ac95d82754ad732f9058142c4417f596205b01916",
+     "reads_sha256": "f8f0b1a50b8fa41b0cf5862dd8193c8633f621f4d827e2e724c23aa0d7683567"
+    },
+    {
+     "n": 12,
+     "seconds": 161.05,
+     "bytes": 499587,
+     "sha256": "e1ac64896c0a7ef0bc18873f811502b6c553dabdbcd1c47c0ec2ced7d8017412",
+     "reads_sha256": "9bf32040a0bf2e4d8007cc3acc483f48c64f9069ad1a65f1b326b328c3ec3056"
+    },
+    {
+     "n": 13,
+     "seconds": 106.89,
+     "bytes": 330224,
+     "sha256": "6dfc72deba5fbb8f0d3902ce471b8c752c247deccd5d617200ec6e7e28e69a96",
+     "reads_sha256": "9ac4f01bf2dece0231575e3badd5b9cc9f94273fc1e0a7ab780bedd0128fd198"
+    },
+    {
+     "n": 14,
+     "seconds": 252.7,
+     "bytes": 786026,
+     "sha256": "40757dbbe45c6f2fb2f0499c8ff103edfea9dbd684cdedaca3d0de0e1bf51ebe",
+     "reads_sha256": "929445869015cc3892a518a223ac60963ed27610ad4c9fbf64a08ce83ce0ce6b"
+    }
+   ],
+   "whole": {
+    "seconds": 2208.293,
+    "bytes": 6293073,
+    "sha256": "4506ef3960f5b1071a2c5e403bb10565daf0305710bdc9bd9da4431b7dfc69f5",
+    "from": [
+     0,
+     184.23,
+     335.777,
+     441.152,
+     565.655,
+     677.678,
+     824.749,
+     952.628,
+     1196.435,
+     1376.825,
+     1508.089,
+     1687.663,
+     1848.71,
+     1955.596
+    ]
+   }
+  },
+  {
+   "id": "malachi",
+   "title": "Malachi",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 169.87,
+     "bytes": 527077,
+     "sha256": "a27b3a8abb54520ae718338f5aef67ab7be25e75d7cb1e41193bbd9a87a7ef40",
+     "reads_sha256": "19c1942d74feb70d016936db3cbd32c2f731c55f0f065f65e44d57efc9158dd9"
+    },
+    {
+     "n": 2,
+     "seconds": 188.2,
+     "bytes": 581760,
+     "sha256": "b9fde11b9adcd33450d6764ba3b52fd47f02ce9e4e4252e8a13a6861190877c1",
+     "reads_sha256": "7801bfc7251d0d6e89f348ebd6b35907b818fa3a4ae67bef274c8da9f4cd6fa3"
+    }
+   ]
+  },
+  {
+   "id": "psalms",
+   "title": "Psalms",
+   "of": 150,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 51.0,
+     "bytes": 150933,
+     "sha256": "e4e3691defbc69bdd4f857efc66d0f6ebd6db24c658bcb64e57d6968763056c0",
+     "reads_sha256": "d8d71b27af2742946ae044a10747d50fea06b9c8d63bfccc2a30807db15ff72a"
     }
    ]
   },
