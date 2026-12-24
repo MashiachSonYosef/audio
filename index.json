@@ -6530,6 +6530,114 @@
      1873.992
     ]
    }
+  },
+  {
+   "id": "esther",
+   "title": "Esther",
+   "of": 10,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 259.86,
+     "bytes": 807323,
+     "sha256": "26e859e1e43d248c37a2995041889dca6dba48fdfcf2a376244f0936e9e68bf8",
+     "reads_sha256": "c6c1d903045e585a539da4c329079a499ee2ac0ee71ef92c1b562dffc8bb9768"
+    },
+    {
+     "n": 2,
+     "seconds": 291.75,
+     "bytes": 909933,
+     "sha256": "9fdd8b96cc913503d93567aebeb2de54be6fbeda4d95ab281622da09b3956274",
+     "reads_sha256": "8a6cd301e702cf30c8e76ae5739c4762c8d95180eded7d5c7070b8ecc72ddd77"
+    },
+    {
+     "n": 3,
+     "seconds": 201.59,
+     "bytes": 628906,
+     "sha256": "2a9f66ce5d37e723ee1cd8e064ef7703129d4e908a75a63a6df25177321891ea",
+     "reads_sha256": "4a438627ca90c8520d13a0d69d316e45363c69ca20a578125122996abb0d1402"
+    },
+    {
+     "n": 4,
+     "seconds": 184.39,
+     "bytes": 570517,
+     "sha256": "665885327b36ef42e20b06cd6a615ebad71a85d9b0e0e3437479cf49dba6513e",
+     "reads_sha256": "8ee6e2bda9dd6baebf118e037a9af8bbbe43079a8891566d65595ca1e940e56f"
+    },
+    {
+     "n": 5,
+     "seconds": 161.94,
+     "bytes": 500588,
+     "sha256": "52176e62d54aeb448a1aa82df31b7e77e491f4158aac679c792a8a7663145728",
+     "reads_sha256": "7fcc7ef0342cd2d70fa103283c13608c5330f2d46c2b0d39ea3eb3665a1e8d7c"
+    },
+    {
+     "n": 6,
+     "seconds": 171.13,
+     "bytes": 531126,
+     "sha256": "d031f025e395b1f96dff8eddb3cb496c07d5248722110ef8c8e6792864b1d8c3",
+     "reads_sha256": "ae7b8fdafd7053e5659edf2df25fd330d6f89eab96470698068c6c2a6ca581b1"
+    },
+    {
+     "n": 7,
+     "seconds": 118.92,
+     "bytes": 367749,
+     "sha256": "3826eaf0202393e402e53c441ca2b6b5198bb676c80d82de30f30ebbfa387acc",
+     "reads_sha256": "a7d617c7f111a524559fe62c6d4ea5c0ecf48e2ccd3364effed85dec4e77a373"
+    },
+    {
+     "n": 8,
+     "seconds": 234.49,
+     "bytes": 732389,
+     "sha256": "1ce14f22f42311e38e66fe8e75fd0b48235c83de43baafe6a4bc863a2dcf4498",
+     "reads_sha256": "141bfa4b79dd0a9beea3964e0a5c9a96cff284bf3836a6f0e62504be783fdb52"
+    },
+    {
+     "n": 9,
+     "seconds": 356.98,
+     "bytes": 1109109,
+     "sha256": "e0030037b2d8045c3f6ee61899e47930f0e2013254d215c28f76d6bf84730557",
+     "reads_sha256": "361e88015156ca3fff993e7596cdf73b092d5ed77dfe0ee930f771813d8b8ea2"
+    },
+    {
+     "n": 10,
+     "seconds": 35.88,
+     "bytes": 109154,
+     "sha256": "c3e443d7150bc2bb9223060bf40edf81544f4cd54cd32170eff873ce46030cd7",
+     "reads_sha256": "8f936073dcc9eca94aea016486c0a93475b373e0137e700ab580c43c8e8485af"
+    }
+   ],
+   "whole": {
+    "seconds": 2016.941,
+    "bytes": 5802681,
+    "sha256": "5e26b638655446febb9f3d901676e9606fba7165f15c0a3c6c30a1901a198c39",
+    "from": [
+     0,
+     259.863,
+     551.617,
+     753.211,
+     937.601,
+     1099.538,
+     1270.67,
+     1389.591,
+     1624.077,
+     1981.056
+    ]
+   }
+  },
+  {
+   "id": "daniel",
+   "title": "Daniel",
+   "of": 12,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 216.37,
+     "bytes": 667134,
+     "sha256": "21b46907144fae204121c2229369a36f2346278ad9a3b8e36005dd902cf8d203",
+     "reads_sha256": "ddd52362d3dded4be6632f12cd80815b46c275eae71c5a354fe6fe1ed9367915"
+    }
+   ]
   }
  ]
 }
