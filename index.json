@@ -1575,29 +1575,176 @@
      "n": 1,
      "seconds": 358.16,
      "bytes": 1103914,
-     "sha256": "6c606c1c60a7a0a03242deb74f6220067d864dcffe9a209b912c238b046cf0da",
      "reads_sha256": "833bfdf9da92edf0e81a4cf6054666b5db5a08d81c6b1fa1881068b7d18d6f52"
     },
     {
      "n": 2,
      "seconds": 246.04,
      "bytes": 761393,
-     "sha256": "df4a59a87e007f0156a3248027a48a8bfca652566ee87674cc82a52ddeceaf21",
      "reads_sha256": "65784979cf2b9d1995398f74d9bd16962f5ad689bde805977c5aa5219beb00c2"
     },
     {
      "n": 3,
      "seconds": 320.33,
      "bytes": 989966,
-     "sha256": "124c117e0dd681b1fd60f6b1489d621a2ae48ddab35b936d5893f710e9e6d90d",
      "reads_sha256": "c2f770fbd8ee76fd4dfe445af9f125f4518b2a536529dcb8c863eee755d3ecf7"
     },
     {
      "n": 4,
      "seconds": 265.85,
      "bytes": 824283,
-     "sha256": "88d461cdeb63029fe104747ac0b04b7efce06a50351eccdfc5a6808c22800feb",
      "reads_sha256": "cb3172e5c0b5905d55e742cfaa9221af2d928cebf0dcc3d7d78541ccd9fd599e"
+    },
+    {
+     "n": 5,
+     "seconds": 274.53,
+     "bytes": 838888,
+     "reads_sha256": "491889528e0d7fed2aca055d777aa1c5696dc24e956232da64fbfaea830c09e7"
+    },
+    {
+     "n": 6,
+     "seconds": 442.72,
+     "bytes": 1374477,
+     "reads_sha256": "7204c2775604f8c2d676f1c79cccdabb7a0420af99d9b529213468c37899e7cc"
+    },
+    {
+     "n": 7,
+     "seconds": 322.56,
+     "bytes": 1007350,
+     "reads_sha256": "395967cb9f60cb7b55091ecfcb71fe2d2f2422d6b0766781a965bebda4d9078a"
+    },
+    {
+     "n": 8,
+     "seconds": 344.62,
+     "bytes": 1062779,
+     "reads_sha256": "d4cab3c6d19a706e4bdb1cc71e608cc5697595e488da147b9c623ffede902ac3"
+    },
+    {
+     "n": 9,
+     "seconds": 587.18,
+     "bytes": 1817228,
+     "reads_sha256": "9df859c81e702cec5975175c9f1df3be72af561b5a733943e5c07454fda2b496"
+    },
+    {
+     "n": 10,
+     "seconds": 174.82,
+     "bytes": 537282,
+     "reads_sha256": "3dc0bcb73b62cad989630dc51b5c19cca014a331423ad01689623fc3a4d8abd1"
+    },
+    {
+     "n": 11,
+     "seconds": 434.14,
+     "bytes": 1346669,
+     "reads_sha256": "f531f547c5c0454a5fff6e16560bca950f989596629f9a5ffd8cb2221bcbb026"
+    },
+    {
+     "n": 12,
+     "seconds": 151.54,
+     "bytes": 467332,
+     "reads_sha256": "95149970ef4a68b164939f1b55354afa5aa11d54754867f16339be8b44aec2a2"
+    },
+    {
+     "n": 13,
+     "seconds": 255.06,
+     "bytes": 787019,
+     "reads_sha256": "61ae36b34393ebb62fa9a4e437ab4d14026eece6bda48e9fc9e19241b170803f"
+    },
+    {
+     "n": 14,
+     "seconds": 234.1,
+     "bytes": 726039,
+     "reads_sha256": "470aecc119781cedc3b795237c2eff3f052c0d3e0ab518dd2d4b916672c6079a"
+    },
+    {
+     "n": 15,
+     "seconds": 217.4,
+     "bytes": 672015,
+     "reads_sha256": "c7ef2cabd53ad484f0336bb37db6ea3ca61c6496bb197058f17320f0860dfbb8"
+    },
+    {
+     "n": 16,
+     "seconds": 372.77,
+     "bytes": 1161521,
+     "reads_sha256": "acc42b1d4b0b8f2cde759c66509d9c352dd3a4dd0ba2aeaaeb287347170d0e47"
+    },
+    {
+     "n": 17,
+     "seconds": 133.89,
+     "bytes": 411445,
+     "reads_sha256": "afb1fd4d12677e732cc7c9d9357932c884b5e71d296a931e262285f49c5da1af"
+    },
+    {
+     "n": 18,
+     "seconds": 351.26,
+     "bytes": 1091174,
+     "reads_sha256": "88b8a9c2d596535f9659479cb13852f162879d992b08ecbfa2eb2c90730573fd"
+    },
+    {
+     "n": 19,
+     "seconds": 367.24,
+     "bytes": 1144173,
+     "reads_sha256": "d14fe81b2a7a79a196e6a19fb2b1f962d0e854b66e18c28093188ccc9495dcf5"
+    },
+    {
+     "n": 20,
+     "seconds": 514.7,
+     "bytes": 1598375,
+     "reads_sha256": "140d9abff5a38a4e020cf1f7aa51f7a8ae145af556e336e6d05df9491b305ba2"
+    },
+    {
+     "n": 21,
+     "seconds": 262.5,
+     "bytes": 812168,
+     "reads_sha256": "a5b00cd79d82f48c1fd02ef1aa2b83350a46f9e8075633271bcc3611709eed20"
+    }
+   ],
+   "whole": {
+    "seconds": 6631.38,
+    "bytes": 19010016,
+    "sha256": "29337a30044c5cae8ce2e38819f529523f4cce6d669574303c4d5e5ea7f1f187",
+    "from": [
+     0,
+     358.16,
+     604.197,
+     924.527,
+     1190.38,
+     1464.907,
+     1907.625,
+     2230.18,
+     2574.801,
+     3161.98,
+     3336.8,
+     3770.941,
+     3922.477,
+     4177.533,
+     4411.629,
+     4629.027,
+     5001.794,
+     5135.685,
+     5486.943,
+     5854.182,
+     6368.878
+    ]
+   }
+  },
+  {
+   "id": "ruth",
+   "title": "Ruth",
+   "of": 4,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 226.2,
+     "bytes": 697197,
+     "sha256": "065dc3e944889a30297897cbc6c02e36571f2c7554369ac55563d2e27eedc2f0",
+     "reads_sha256": "69e4369287baae7acb36d5976bac96d2769b664ab1ae47ce58b92bd926739852"
+    },
+    {
+     "n": 2,
+     "seconds": 270.66,
+     "bytes": 841431,
+     "sha256": "8caf04f1ba7d85313d0b844166aa20451ae9b013a04e89f27a3699db854424ee",
+     "reads_sha256": "3da72610b97510b8088fbf9d817d0bb7a68f07cb1cb53575e539c13269ca27b2"
     }
    ]
   },
