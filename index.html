@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Tanakh, read aloud</title><meta name="description" content="The thirty-nine books read aloud in English, from Genesis on. Plays with the screen locked.">
+<style>
+:root{--bg:#e8dcc2;--cell:#dccdab;--ink:#3a2d1d;--soft:#5f4c35;--blue:#1f4f82;--red:#a01c2c;--bronze:#6d523a}
+*{box-sizing:border-box}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Georgia,'Times New Roman',serif}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,input:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+main{max-width:720px;margin:auto;padding:calc(28px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.1;margin:0 0 6px}p{margin:0 0 14px}.soft{color:var(--soft);font-size:15px}
+#go{display:block;width:100%;min-height:96px;border:0;border-radius:18px;background:var(--blue);color:#fff;font-size:26px;margin:20px 0 8px;padding:14px}
+#go small{display:block;font-size:16px;opacity:.9}
+.b{border-bottom:1px solid #0002;padding:10px 0}.b>div{display:flex;gap:10px;align-items:center}.b h2{flex:1;font-size:21px;margin:0;font-weight:600}
+.b button{border:1.5px solid var(--bronze);background:none;border-radius:999px;min-height:44px;padding:0 16px;font-size:16px}.b .play{background:var(--blue);border-color:var(--blue);color:#fff}
+.ch{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0 4px}.ch button{min-width:48px;padding:0 10px}
+#p{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;z-index:9;padding:calc(18px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+#p .at{display:flex;justify-content:space-between;align-items:center;gap:12px}#p .at b{font-size:22px;color:#4d1f5c}
+#say{flex:0 1 auto;min-height:5.2em;max-height:34vh;overflow:auto;color:var(--blue);font-size:clamp(21px,5.6vw,30px);line-height:1.4;margin:14px 0}#say i{font-style:normal;opacity:.45}#say i.on{opacity:1}
+#stop{flex:1 1 auto;min-height:38vh;border:0;border-radius:28px;background:var(--red);color:#fff;font-size:clamp(40px,13vw,84px);letter-spacing:.02em}#stop.off{background:var(--blue)}
+#bar{width:100%;height:44px;margin:12px 0 0;accent-color:var(--blue)}.t{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums}
+.row{display:flex;gap:10px;margin-top:8px}.row button{flex:1;min-height:56px;border:1.5px solid var(--bronze);background:var(--cell);border-radius:14px;font-size:16px}#shut{border:1.5px solid var(--bronze);background:none;border-radius:999px;min-height:44px;padding:0 16px;font-size:16px}
+#msg{color:var(--red);font-size:15px;min-height:1.4em;margin:6px 0 0}
+</style></head><body>
+<main><h1>The Tanakh, read aloud</h1><p id="have" class="soft">Finding what is recorded…</p>
+<button id="go" disabled>Play<small>from Genesis 1</small></button><p class="soft">It goes on from book to book, also with the screen locked, and remembers your place. For a drive, keep the books on your phone first, so it plays with no signal.</p>
+<div id="list"></div>
+<p class="soft" style="margin-top:24px">The words are STEP Bible's word-by-word English, as <a href="https://fireandhail.com/">fireandhail.com</a> shows it. Data created by <a href="https://www.stepbible.org">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), from <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.github.io/STEPBible-Data</a>. Changes: the words stand in the order the page draws, signs and brackets are not said, and the pauses follow the accents of the Hebrew. The voice is a computer's: Kokoro v1.0 (Apache 2.0).</p></main>
+<div id="p" role="dialog" aria-label="Now reading" hidden><div class="at"><b id="where"></b><button id="shut">Books</button></div><div id="say" aria-live="off"></div>
+<button id="stop">Stop</button><input id="bar" type="range" min="0" max="1" step="1" value="0" aria-label="place in the book"><div class="t"><span id="now"></span><span id="left"></span></div>
+<div class="row"><button id="back">Chapter back</button><button id="b30">Back 30 s</button><button id="next">Next chapter</button></div><p id="msg" role="status"></p></div>
+<audio id="a" preload="auto"></audio>
+<script>{
+const $=(i)=>document.getElementById(i),a=$("a"),KEEP="fh-audio-v1";let books=[],flat=[],cur=null,doc=null,blob=null,drag=false,turn=0;
+const store={get(){try{return JSON.parse(localStorage.getItem("fh.audio"))}catch{return null}},set(v){try{localStorage.setItem("fh.audio",JSON.stringify(v))}catch{}}};
+const clock=(s)=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s%60).padStart(2,"0")};
+const url=(c,e)=>`${c.book.id}/${String(c.n).padStart(3,"0")}.${e}`,name=(c)=>`${c.book.title} ${c.n}`,kept=async(u)=>{try{return await (await caches.open(KEEP)).match(u)}catch{return null}};
+const load=async(c,at,play=true)=>{const my=++turn;cur=c;doc=null;$("msg").textContent="";$("where").textContent=name(c);$("say").textContent="";
+ const b=c.book;$("bar").max=Math.round(b.seconds);
+ let src=url(c,"webm");const k=await kept(src);if(my!==turn)return;if(blob){URL.revokeObjectURL(blob);blob=null}if(k){blob=URL.createObjectURL(await k.blob());if(my!==turn)return;src=blob}
+ a.src=src;if(at)a.addEventListener("loadedmetadata",()=>{if(my===turn)a.currentTime=Math.min(at,(a.duration||at+1)-.5)},{once:true});
+ if(play){a.volume=.25;a.play().then(()=>{let v=.25;const up=setInterval(()=>{v=Math.min(1,v+.08);a.volume=v;if(v>=1)clearInterval(up)},90)}).catch((e)=>{a.volume=1;if(my===turn&&e.name!=="AbortError")$("msg").textContent="It did not start. Press Play again."})}
+ media();try{const j=await kept(url(c,"json"))||await fetch(url(c,"json"));const d=await j.json();if(my===turn){doc=d;paint()}}catch{}};
+const media=()=>{if(!("mediaSession" in navigator))return;const m=navigator.mediaSession;m.metadata=new MediaMetadata({title:name(cur),artist:"The Tanakh, read aloud",album:cur.book.title});};
+const act=(k,f)=>{try{navigator.mediaSession.setActionHandler(k,f)}catch{}};
+if("mediaSession" in navigator){act("play",()=>a.play());act("pause",()=>a.pause());act("stop",()=>a.pause());act("previoustrack",()=>step(-1));act("nexttrack",()=>step(1));act("seekbackward",()=>{a.currentTime=Math.max(0,a.currentTime-30)});act("seekforward",()=>{a.currentTime+=30});act("seekto",(d)=>{a.currentTime=d.seekTime})}
+const step=(n)=>{const i=flat.indexOf(cur)+n;if(flat[i])load(flat[i],0);else{a.pause();$("msg").textContent=n>0?"That is the last chapter recorded so far.":""}};
+let line=null;const paint=()=>{if(!cur)return;const b=cur.book,t=a.currentTime||0,at=cur.from+t;if(!drag){$("bar").value=at;$("now").textContent=clock(at)}$("left").textContent=clock(b.seconds-at)+" left in "+b.title;
+ if(doc){const v=[...doc.verses].reverse().find((x)=>x.t<=t+.05)||doc.verses[0];if(line!==v){line=v;$("where").textContent=`${cur.book.title} ${v.l}`;$("say").replaceChildren(...v.p.flatMap((p)=>{const i=document.createElement("i");i.textContent=p[2]+" ";return [i]}));$("say").scrollTop=0}[...$("say").children].forEach((i,k)=>i.classList.toggle("on",t>=v.p[k][0]-.05&&t<=v.p[k][1]+.35))}};
+const face=()=>{const on=!a.paused;$("stop").textContent=on?"Stop":"Play";$("stop").classList.toggle("off",!on);if("mediaSession" in navigator)navigator.mediaSession.playbackState=on?"playing":"paused"};
+const save=()=>{if(cur)store.set({b:cur.book.id,n:cur.n,t:Math.floor(a.currentTime||0)})};
+a.addEventListener("timeupdate",()=>{paint();if(Math.floor(a.currentTime)%5===0)save()});a.addEventListener("play",face);a.addEventListener("pause",()=>{face();save()});a.addEventListener("ended",()=>step(1));
+a.addEventListener("error",()=>{if(a.src)$("msg").textContent="This chapter did not load. No signal? Press Play to try again."});
+$("stop").onclick=()=>{if(a.paused){if(a.error)load(cur,a.currentTime);else a.play().catch(()=>{})}else a.pause()};
+$("shut").onclick=()=>{$("p").hidden=true;draw()};$("back").onclick=()=>a.currentTime>8?(a.currentTime=0):step(-1);$("next").onclick=()=>step(1);$("b30").onclick=()=>{a.currentTime=Math.max(0,a.currentTime-30)};
+$("bar").oninput=()=>{drag=true;$("now").textContent=clock(+$("bar").value)};$("bar").onchange=()=>{drag=false;const x=+$("bar").value,c=[...cur.book.list].reverse().find((k)=>k.from<=x);if(c===cur)a.currentTime=x-c.from;else load(c,x-c.from)};
+const open=(c,at=0)=>{$("p").hidden=false;load(c,at);face()};
+const keep=async(b,btn)=>{const all=b.list.flatMap((c)=>[url(c,"webm"),url(c,"json")]);let n=0;btn.disabled=true;try{const box=await caches.open(KEEP);if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();for(const u of all){if(!(await box.match(u)))await box.add(u);n++;btn.textContent=`Keeping ${Math.round(100*n/all.length)}%`}btn.textContent="On this phone"}catch{btn.disabled=false;btn.textContent="Try again"}};
+const draw=async()=>{const s=store.get(),c=s&&flat.find((x)=>x.book.id===s.b&&x.n===s.n);const f=c||flat[0];if(!f)return;$("go").disabled=false;$("go").innerHTML="";$("go").append(c?"Go on":"Play");const sm=document.createElement("small");sm.textContent=c?`${name(c)}, at ${clock(s.t)}`:`from ${name(f)}`;$("go").append(sm);$("go").onclick=()=>open(f,c?s.t:0)};
+const go=async()=>{const d=await (await fetch("index.json",{cache:"no-cache"}).catch(()=>caches.match("index.json"))).json();try{(await caches.open(KEEP)).put("index.json",new Response(JSON.stringify(d)))}catch{}
+ books=d.books;for(const b of books){let s=0;b.list=b.chapters.map((c)=>{const x={...c,book:b,from:s};s+=c.seconds;return x});b.seconds=s}flat=books.flatMap((b)=>b.list);
+ $("have").textContent=((m)=>`${m<90?m+" minutes":(m/60).toFixed(m<600?1:0)+" hours"} recorded so far, in English, in ${books.length} of the 39 books. ${books.length===39&&books.every((b)=>b.list.length===b.of)?"":"More is added as it is recorded."}`)(Math.round(flat.reduce((s,c)=>s+c.seconds,0)/60));
+ for(const b of books){const r=document.createElement("div");r.className="b";const h=document.createElement("div"),t=document.createElement("h2"),pl=document.createElement("button"),kp=document.createElement("button"),ch=document.createElement("div");t.textContent=b.title;pl.textContent="Play";pl.className="play";pl.setAttribute("aria-label","Play "+b.title);kp.textContent="Keep";kp.setAttribute("aria-label",`Keep ${b.title} on this phone`);ch.className="ch";
+  const sub=document.createElement("p");sub.className="soft";sub.style.margin="0";sub.textContent=`${clock(b.seconds)} · ${b.list.length===b.of?b.of+" chapters":b.list.length+" of "+b.of+" chapters so far"} · ${Math.max(1,Math.round(b.list.reduce((s,c)=>s+c.bytes,0)/1e6))} MB`;
+  pl.onclick=()=>open(b.list[0]);kp.onclick=()=>keep(b,kp);h.append(t,kp,pl);const dt=document.createElement("details"),su=document.createElement("summary");su.textContent="Chapters";su.className="soft";dt.append(su,ch);b.list.forEach((c)=>{const x=document.createElement("button");x.textContent=c.n;x.setAttribute("aria-label",name(c));x.onclick=()=>open(c);ch.append(x)});r.append(h,sub,dt);$("list").append(r);
+  Promise.all(b.list.map((c)=>kept(url(c,"webm")))).then((k)=>{if(k.every(Boolean)){kp.textContent="On this phone";kp.disabled=true}})}draw()};
+go().catch(()=>{$("have").textContent="The list did not load. Check your signal and open the page again."});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+}</script></body></html>

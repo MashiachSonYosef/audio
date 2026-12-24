@@ -1,0 +1,86 @@
+{
+ "schema": "AUDIO_INDEX_V1",
+ "language": "English",
+ "voice": "Kokoro v1.0 (Apache 2.0): af_heart 0.8, af_bella 0.2",
+ "words": "STEP Bible's word-by-word English as the site's pages show it (CC BY 4.0)",
+ "fingerprints": "sha256: the sound file as served; reads_sha256: a line a verse, its reference, a blank and its words",
+ "books": [
+  {
+   "id": "genesis",
+   "title": "Genesis",
+   "of": 50,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 282.5,
+     "bytes": 869150,
+     "sha256": "028c124797e220f1b4b7ce8466fabccbafa4d49a955261c442bae9e926c78c88",
+     "reads_sha256": "c3a893b77360f9e8dee930ec809a5279e26600c082f03cc0bd1530c237a18690"
+    },
+    {
+     "n": 2,
+     "seconds": 209.3,
+     "bytes": 639964,
+     "sha256": "ff2cc42f908e0f956d90b72d1d0e739a4260b44c558e6c0933864c36ddbb32aa",
+     "reads_sha256": "86fea12d0485fc669bbd0861012816f8c258f084b10195f68a0b1001562f3951"
+    },
+    {
+     "n": 3,
+     "seconds": 226.56,
+     "bytes": 697365,
+     "sha256": "e850b2cfd3a7f6d63176b83fd5911a8f75639900e17cc2788c4078c15e5b26a8",
+     "reads_sha256": "eba4fb8dd3b905926e617905650ed9d81bfa98cadc3d449f9be7ab5a1826128f"
+    },
+    {
+     "n": 4,
+     "seconds": 218.83,
+     "bytes": 668726,
+     "sha256": "04fc7571d2c4d11b084073f0ee8eca172812e095d53595933836c4f23d3f862f",
+     "reads_sha256": "d579b46d8f71ef12dc6bb45146a2ac49110c29ec7b8522a2fac02f0de45bb481"
+    },
+    {
+     "n": 5,
+     "seconds": 227.18,
+     "bytes": 684304,
+     "sha256": "64c8fc3cf7af512b1997a9e6e5c4051377baa116510246ba8f480ae85c848103",
+     "reads_sha256": "ef358351c359b4bf062e41aff472802eff7e721779afd92ace0ea60e601d2fa2"
+    },
+    {
+     "n": 6,
+     "seconds": 197.43,
+     "bytes": 605145,
+     "sha256": "6eba0e1f9f73170898219c66506019c7e852a486376366536c07a1b296203289",
+     "reads_sha256": "53bfa8a203a1e660aadf75b19e7c4dd297cdefeb3e8015ff5ae1a470f92dbbe9"
+    },
+    {
+     "n": 7,
+     "seconds": 207.87,
+     "bytes": 636622,
+     "sha256": "a0fcbed3688e6bc1e601cbcdf24cd0681cfbb1a8d5ac5034b168cbf8468bd00c",
+     "reads_sha256": "5771cfea5a2e4879beba5d9062d2ef64914901b595bc7e51f10026ee87802747"
+    },
+    {
+     "n": 8,
+     "seconds": 204.04,
+     "bytes": 627145,
+     "sha256": "c0a2938973d6f94c3e239c729f837404b1a5670730c1cf5d8fafcf85bc8fd24c",
+     "reads_sha256": "de02a65919bfc80c96f280387c96087fecdfcf513860c9ca85f8b504fc263242"
+    },
+    {
+     "n": 9,
+     "seconds": 236.41,
+     "bytes": 721834,
+     "sha256": "49809ce493937b53c53fa07cd8579b557a2cbb97b2ef17e8a5d019f9f40e65be",
+     "reads_sha256": "1c2b9c18815c6ce825367db5501ca7cedead7c1b93fbc6b48caa0c077098855f"
+    },
+    {
+     "n": 10,
+     "seconds": 198.23,
+     "bytes": 593146,
+     "sha256": "3295589f8d01ce4a166eef9f6f623e16964d25d4a89cc32747a6c47410f36693",
+     "reads_sha256": "6c5df92514796127c2c4c1d82633a4eb5599f292a283688b9e8d7681f2dd7f9e"
+    }
+   ]
+  }
+ ]
+}
