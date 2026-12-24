@@ -4222,6 +4222,28 @@
    }
   },
   {
+   "id": "obadiah",
+   "title": "Obadiah",
+   "of": 1,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 215.56,
+     "bytes": 665354,
+     "sha256": "9e64ecdc7526f1b367036c2832b55b54ed47baa4ef21bd873854eb1fc725bf89",
+     "reads_sha256": "633a16222aff9b0a8b961f271d503ef8da93873cbb04a2dc79c03679be9e690c"
+    }
+   ],
+   "whole": {
+    "seconds": 215.561,
+    "bytes": 615596,
+    "sha256": "7a423cb04efc8421e8ba642baca6f58e428e1de7c9772d4307419993c30f5863",
+    "from": [
+     0
+    ]
+   }
+  },
+  {
    "id": "jonah",
    "title": "Jonah",
    "of": 4,
@@ -4239,8 +4261,33 @@
      "bytes": 258683,
      "sha256": "efb2b8814da38e686f55c692d907800e08e53324404483e38e22d5f383bd86ef",
      "reads_sha256": "8d3469420397e9f80ad72e342e833e29a2e8c393714563c325eba3258e35cf7c"
+    },
+    {
+     "n": 3,
+     "seconds": 99.06,
+     "bytes": 303450,
+     "sha256": "d12e75c9e11a97ca482edac570a9e021aa983a4f0236a25a96bb3a9d530121ea",
+     "reads_sha256": "c41e3b2c5ef74a92fa4a793042f688326baffe64339d655be898941bb6e64349"
+    },
+    {
+     "n": 4,
+     "seconds": 115.87,
+     "bytes": 356341,
+     "sha256": "fb1a685a35f54271ad0be47361f2a4542fbbfc2fad6c12a0100fb4e0bfd3de89",
+     "reads_sha256": "ccdd89d74517f6e0d25d6bbcd29fd8ee50a365a58987ca181a61ffac859b9270"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 462.053,
+    "bytes": 1307199,
+    "sha256": "c5da0b818929a141e69fb7faa08e601ff0333b6d272c96efee73d8226a9270e2",
+    "from": [
+     0,
+     161.043,
+     247.125,
+     346.185
+    ]
+   }
   },
   {
    "id": "proverbs",
