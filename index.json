@@ -6413,8 +6413,30 @@
      "bytes": 339301,
      "sha256": "401121ca6b641726b08f4b9549068bae34e92f152b9f49ce199994ee815fd878",
      "reads_sha256": "63ff7a4ceea6073063b39bd2dbe2ed1319813f32c1d8aa8463f1742d65fd7cb7"
+    },
+    {
+     "n": 8,
+     "seconds": 128.03,
+     "bytes": 391430,
+     "sha256": "a7f955dfd46b131ad7b8b468e39840eef2bb5a3126810f1b98b7daea9d62406a",
+     "reads_sha256": "e3ed21996cab6a81b56e28a5b33439fa82c501704ee0e25b36a421c1badf4504"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 960.038,
+    "bytes": 2699855,
+    "sha256": "065c7cd628bcfa78eafea445d11536dc6c9f1d401e334208aa035cb7ad3fcf90",
+    "from": [
+     0,
+     119.771,
+     249.388,
+     349.065,
+     485.809,
+     623.987,
+     720.366,
+     832.005
+    ]
+   }
   },
   {
    "id": "lamentations",
@@ -6464,6 +6486,20 @@
      1100.765
     ]
    }
+  },
+  {
+   "id": "ecclesiastes",
+   "title": "Ecclesiastes",
+   "of": 12,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 148.43,
+     "bytes": 452920,
+     "sha256": "595f4a983baf59d1daa4f2a6ca003ec4268c31a91f54f9fee7b04a6b0d543388",
+     "reads_sha256": "50376dac5577f3a7578ce6c96f3f0aad109495ce75225552cd7b424d1b80c07f"
+    }
+   ]
   }
  ]
 }
