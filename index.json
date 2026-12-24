@@ -4066,6 +4066,55 @@
      "sha256": "9d964e9c506f134da5407dc28ce796e745fbed410e3a913eaa32270ddbe3ab82",
      "reads_sha256": "be4d43e6b83c3894b5c694aa278f459d0a54beb7f7d505c207a985dd86157fb8"
     }
+   ],
+   "whole": {
+    "seconds": 1843.707,
+    "bytes": 5210503,
+    "sha256": "7447d1662ec7b2c4d66a0bfcd8f2658903916043c3422f6ae28e881fde213d2f",
+    "from": [
+     0,
+     92.678,
+     348.865,
+     405.967,
+     582.625,
+     716.913,
+     808.008,
+     948.992,
+     1068.412,
+     1237.511,
+     1392.193,
+     1490.649,
+     1615.768,
+     1748.983
+    ]
+   }
+  },
+  {
+   "id": "joel",
+   "title": "Joel",
+   "of": 4,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 186.64,
+     "bytes": 572251,
+     "sha256": "c9f1b6b5f47faf9698504750c0e46bfd88ea3d2d7d5749d21e6be8510ee2521c",
+     "reads_sha256": "dd38ccbbfe3a866040a55303e0a2797fde011c9a6fb09808dbd613117431c220"
+    }
+   ]
+  },
+  {
+   "id": "amos",
+   "title": "Amos",
+   "of": 9,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 159.08,
+     "bytes": 490738,
+     "sha256": "1099573fcb7e50e0724955c58431175596bddfabfb5cd060032a8c31105233a2",
+     "reads_sha256": "9826e7f21a301cf48fa4738196585e1bce1488d686b753910cde2504a74b1b7f"
+    }
    ]
   },
   {
