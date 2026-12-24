@@ -4436,6 +4436,58 @@
    }
   },
   {
+   "id": "zephaniah",
+   "title": "Zephaniah",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 196.84,
+     "bytes": 609204,
+     "sha256": "c010737016b7b5222876de664797d8ea0d0c6c90fb8c2b4f3c9beb4a6b8258c9",
+     "reads_sha256": "fe25df0916a174fe7f4b5e4c0ed5b561670a00d550797ab2514c03623e475bb3"
+    },
+    {
+     "n": 2,
+     "seconds": 171.25,
+     "bytes": 531190,
+     "sha256": "cd292c2cd09cd446959e8c778fa8101cd1e52e0877898028713ccd485b870116",
+     "reads_sha256": "9d62496d0da258b08f5ae9b03dbbbb4a09fff3df0746d8876e6e82f0cc75db90"
+    },
+    {
+     "n": 3,
+     "seconds": 208.6,
+     "bytes": 644490,
+     "sha256": "797e1e259c0b2abe7b709ed8f19bf92821ef7fb0aae935a0e336e6ab6bfa4144",
+     "reads_sha256": "e59e580d359bb3d42247ddd740521c50d61e97576b6d735e805a44780f399fe7"
+    }
+   ],
+   "whole": {
+    "seconds": 576.686,
+    "bytes": 1651379,
+    "sha256": "4bb252b294b94871338589d827dc47c794479e7d4c81ef0968d4c0e33b06f02b",
+    "from": [
+     0,
+     196.836,
+     368.083
+    ]
+   }
+  },
+  {
+   "id": "haggai",
+   "title": "Haggai",
+   "of": 2,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 156.31,
+     "bytes": 481195,
+     "sha256": "478381f14725013f64766868dca24b96dd66ff7eebba1d3b584e7ef669b9c8cc",
+     "reads_sha256": "66ec30f10bf4b3b5625b55845b005519cbc65d2706a3eb9afc1f074dda15b3f5"
+    }
+   ]
+  },
+  {
    "id": "proverbs",
    "title": "Proverbs",
    "of": 31,
