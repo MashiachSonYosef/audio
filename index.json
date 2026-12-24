@@ -4290,6 +4290,90 @@
    }
   },
   {
+   "id": "micah",
+   "title": "Micah",
+   "of": 7,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 160.67,
+     "bytes": 493699,
+     "sha256": "cec442f6955b95e7448623db8d61fe5690e41e43b57fe6c0b74d11c74308ecca",
+     "reads_sha256": "6d3b39813589bed6f47d0073bf04b5b7b65280bf8cc327d809a5d91a7f447b7e"
+    },
+    {
+     "n": 2,
+     "seconds": 137.17,
+     "bytes": 422293,
+     "sha256": "af0cd54f62a5d0c3ada0ade8c855b979b481ad3ad9eb44d870f39686c8ecddbc",
+     "reads_sha256": "0b15ee27a6e558702a1d90163d02c2e0a75fa73756029ee564e4f1a622635a5b"
+    },
+    {
+     "n": 3,
+     "seconds": 121.54,
+     "bytes": 372504,
+     "sha256": "fabc561270af0f7efe985444e8f8137ab815502def7aa616df02fecc2576d281",
+     "reads_sha256": "0b25ecdef351988c8200d8b2317d2813e821340b7b224303feb632252d7f64b0"
+    },
+    {
+     "n": 4,
+     "seconds": 170.0,
+     "bytes": 527991,
+     "sha256": "6c25bd46611d7989c7e092a094883650d6100b813deadbc72472f39eb9c00023",
+     "reads_sha256": "fcc46239c5c4f1323f760eca91140af919e4ced29c733d8033d45fd023cdba2b"
+    },
+    {
+     "n": 5,
+     "seconds": 137.68,
+     "bytes": 422333,
+     "sha256": "12265cdc7c9c297249b547e4aecbbe9d60cd4fe817cf69940de3cf1249543257",
+     "reads_sha256": "d0083cb1842af6e4728f4b28dd9d68af857eec7640decd4971066a7bda3edd00"
+    },
+    {
+     "n": 6,
+     "seconds": 152.93,
+     "bytes": 468723,
+     "sha256": "8a8f797bdb03315d210eeb259030d7661891b9e8b22d128dfbc5ff1a43bc7c12",
+     "reads_sha256": "0e00e6644028f5a4ece27ac53472e50f8c744e77ffd4c166ed200c5373a76e94"
+    },
+    {
+     "n": 7,
+     "seconds": 194.27,
+     "bytes": 596443,
+     "sha256": "e0427c6647ea8c1e0b788fa1a926104271dbfdeab20b8e705884200eb317e3e2",
+     "reads_sha256": "b8c8c97821f3e765fd4e70be3edeb6988e2cfc0227b67c3a52d9495c783bff02"
+    }
+   ],
+   "whole": {
+    "seconds": 1074.262,
+    "bytes": 3055676,
+    "sha256": "7467c1d5938926ee67bae401116436ff1cf473bf6e6f84127fd3bfecb5df6358",
+    "from": [
+     0,
+     160.675,
+     297.846,
+     419.382,
+     589.383,
+     727.065,
+     879.995
+    ]
+   }
+  },
+  {
+   "id": "nahum",
+   "title": "Nahum",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 123.09,
+     "bytes": 374383,
+     "sha256": "5e6f37d627bfee907fbefe385eea2d2ce341ed7b24a62b9f0747e22acedc620a",
+     "reads_sha256": "cd401eada32c6ace6f9d7ba26db78845ea8d743ad637fa0bc71b5c5aa8dfd90b"
+    }
+   ]
+  },
+  {
    "id": "proverbs",
    "title": "Proverbs",
    "of": 31,
