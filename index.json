@@ -2238,6 +2238,48 @@
    }
   },
   {
+   "id": "i-kings",
+   "title": "I Kings",
+   "of": 22,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 543.85,
+     "bytes": 1682450,
+     "sha256": "390ea433af20275c92851c2fc8f13ad06754356cf86edef8a22c19a7bb0b065a",
+     "reads_sha256": "2c753c1459f02ec82231cb255783681dd8d4c7b83e2e34fe80f7ea2728b1e94c"
+    },
+    {
+     "n": 2,
+     "seconds": 516.69,
+     "bytes": 1604387,
+     "sha256": "ecb6c85083237ff994811513aace6f36d096b149c724e06433c508547d3c71db",
+     "reads_sha256": "6af872e9bf979cf830a34a5e8b398f443cd6c62629de397b044c7ff4956d4916"
+    },
+    {
+     "n": 3,
+     "seconds": 298.34,
+     "bytes": 922652,
+     "sha256": "e124a0d3c7564e6cdb71a8fa91f31693e8a161c7e96fa978a67727515367736f",
+     "reads_sha256": "4aeb1a91449b3995a4ea49c38ccfeed0889a8af14232ca61ec9a26f4d034015e"
+    },
+    {
+     "n": 4,
+     "seconds": 140.5,
+     "bytes": 423683,
+     "sha256": "720aae0bb22b7e1ca4d6ff77d52a166e56662f40ff6e41a4b33bc6ee5da2bac5",
+     "reads_sha256": "f6f24ee45a9d62f89e48713867fd9c994780f56ee1fff658e9bf922f96356dbf"
+    },
+    {
+     "n": 5,
+     "seconds": 327.81,
+     "bytes": 1013933,
+     "sha256": "034125e7d7c3343549320d1535d4bdacc624310760aecf3442ffac377cac2ca6",
+     "reads_sha256": "028bb34b674aacf037b976476eeb7950ae54a3d1c3c6c011358236df5d97a9b6"
+    }
+   ]
+  },
+  {
    "id": "ezekiel",
    "title": "Ezekiel",
    "of": 48,
