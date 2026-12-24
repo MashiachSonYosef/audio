@@ -28,6 +28,7 @@ h1{font-size:clamp(30px,8vw,44px);line-height:1.1;margin:0 0 6px}p{margin:0 0 14
 .row svg{width:26px;height:26px;fill:currentColor;display:block}.row #stop{width:clamp(88px,24vw,104px);height:clamp(88px,24vw,104px);color:var(--bg);border:2px solid var(--bronze);background:var(--bronze)}
 .row #stop svg{width:46px;height:46px}.row button:active{filter:brightness(.92)}
 #shut{border:1.5px solid var(--bronze);background:none;border-radius:999px;min-height:44px;padding:0 16px;font-size:16px}
+.t{align-items:center}#pace{font:inherit;font-size:16px;color:inherit;background:none;border:1.5px solid var(--bronze);border-radius:999px;min-height:44px;padding:0 10px;text-align:center}
 #msg{color:var(--red);font-size:15px;min-height:1.4em;margin:6px 0 0}
 </style></head><body>
 <main><h1>The Tanakh, read aloud</h1><p id="have" class="soft">Finding what is recorded…</p>
@@ -35,13 +36,16 @@ h1{font-size:clamp(30px,8vw,44px);line-height:1.1;margin:0 0 6px}p{margin:0 0 14
 <div id="list"></div>
 <p class="soft" style="margin-top:24px">The words are STEP Bible's word-by-word English, as <a href="https://fireandhail.com/">fireandhail.com</a> shows it. Data created by <a href="https://www.stepbible.org">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), from <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.github.io/STEPBible-Data</a>. Changes: the words stand in the order the page draws, signs and brackets are not said, and the pauses follow the accents of the Hebrew. The voice is a computer's: Kokoro v1.0 (Apache 2.0).</p></main>
 <div id="p" role="dialog" aria-label="Now reading" hidden><div class="at"><b id="where"></b><button id="shut">Books</button></div><button id="say" aria-label="The words being read; press to pause or play"></button>
-<div class="deck"><input id="bar" type="range" min="0" max="1" step="1" value="0" aria-label="place in the book"><div class="t"><span id="now"></span><span id="left"></span></div>
+<div class="deck"><input id="bar" type="range" min="0" max="1" step="1" value="0" aria-label="place in the book"><div class="t"><span id="now"></span><select id="pace" aria-label="How fast it reads"></select><span id="left"></span></div>
 <div class="row"><button id="back" aria-label="Chapter back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2.6v14H5zM20 5v14L9 12z"/></svg></button><button id="b30" aria-label="Back 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14L2.500 12zM21.500 5v14L12 12z"/></svg></button><button id="stop" aria-label="Pause"></button><button id="f30" aria-label="Forward 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14l9.500-7zM2.500 5v14L12 12z"/></svg></button><button id="next" aria-label="Next chapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.400 5H19v14h-2.600zM4 5v14l11-7z"/></svg></button></div></div><p id="msg" role="status"></p></div>
 <audio id="a" preload="auto"></audio>
 <script>{
 const $=(i)=>document.getElementById(i),a=$("a"),KEEP="fh-audio-v1";let books=[],flat=[],cur=null,doc=null,blob=null,drag=false,turn=0;
 const store={get(){try{return JSON.parse(localStorage.getItem("fh.audio"))}catch{return null}},set(v){try{localStorage.setItem("fh.audio",JSON.stringify(v))}catch{}}};
 const clock=(s)=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s%60).padStart(2,"0")};
+// how fast it reads, kept on the phone; a new file begins at the default rate, so both are set
+const pace={get(){try{return Number(localStorage.getItem("fh.pace"))||1}catch{return 1}},set(v){a.defaultPlaybackRate=v;a.playbackRate=v;a.preservesPitch=true;try{localStorage.setItem("fh.pace",v)}catch{}}};
+for(const v of [0.5,0.75,1,1.25,1.5,2,2.5,3]){const o=document.createElement("option");o.value=v;o.textContent=v+"\u00d7";$("pace").append(o)}$("pace").value=String(pace.get());pace.set(pace.get());$("pace").onchange=()=>{pace.set(Number($("pace").value));paint()};
 const url=(c,e)=>`${c.book.id}/${String(c.n).padStart(3,"0")}.${e}`,name=(c)=>`${c.book.title} ${c.n}`,kept=async(u)=>{try{return await (await caches.open(KEEP)).match(u)}catch{return null}};
 // A BOOK THAT IS WHOLE IS ONE SOUND FILE, so that with the screen locked nothing has to start again between its chapters: a phone takes
 // the change from one file to another for the end of the sound, and puts the page to sleep. base is where the chapter begins in its file.
@@ -66,7 +70,7 @@ const act=(k,f)=>{try{navigator.mediaSession.setActionHandler(k,f)}catch{}};
 if("mediaSession" in navigator){act("play",()=>a.play());act("pause",()=>a.pause());act("stop",()=>a.pause());act("previoustrack",()=>step(-1));act("nexttrack",()=>step(1));act("seekbackward",()=>{a.currentTime=Math.max(0,a.currentTime-30)});act("seekforward",()=>{a.currentTime+=30});act("seekto",(d)=>{a.currentTime=d.seekTime})}
 const fill=()=>$("bar").style.setProperty("--at",100*$("bar").value/$("bar").max+"%");
 const step=(n)=>{const i=flat.indexOf(cur)+n;if(flat[i])load(flat[i],0);else{a.pause();$("msg").textContent=n>0?"That is the last chapter recorded so far.":""}};
-const PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.400v16H6zM13.600 4H18v16h-4.400z"/></svg>',PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.500v17L21 12z"/></svg>';let line=null;const paint=()=>{if(!cur)return;const b=cur.book,t=pos(),at=cur.from+t;if(!drag){$("bar").value=at;fill();$("now").textContent=clock(at)}$("left").textContent=clock(b.seconds-at)+" left in "+b.title;
+const PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.400v16H6zM13.600 4H18v16h-4.400z"/></svg>',PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.500v17L21 12z"/></svg>';let line=null;const paint=()=>{if(!cur)return;const b=cur.book,t=pos(),at=cur.from+t;if(!drag){$("bar").value=at;fill();$("now").textContent=clock(at)}$("left").textContent=clock((b.seconds-at)/a.playbackRate)+" left in "+b.title;
  if(doc){const v=[...doc.verses].reverse().find((x)=>x.t<=t+.05)||doc.verses[0];if(line!==v){line=v;$("where").textContent=`${cur.book.title} ${v.l}`;const s=document.createElement("span");s.append(...v.p.map((p)=>{const i=document.createElement("i");i.textContent=p[2]+" ";return i}));$("say").replaceChildren(s);$("say").scrollTop=0}[...$("say").querySelectorAll("i")].forEach((i,k)=>i.classList.toggle("on",t>=v.p[k][0]-.05&&t<=v.p[k][1]+.35))}};
 const face=()=>{const on=!a.paused;$("stop").innerHTML=on?PAUSE:PLAY;$("stop").setAttribute("aria-label",on?"Pause":"Play");if("mediaSession" in navigator)navigator.mediaSession.playbackState=on?"playing":"paused"};
 const save=()=>{if(cur)store.set({b:cur.book.id,n:cur.n,t:Math.floor(pos())})};
