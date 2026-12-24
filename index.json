@@ -4370,6 +4370,44 @@
      "bytes": 374383,
      "sha256": "5e6f37d627bfee907fbefe385eea2d2ce341ed7b24a62b9f0747e22acedc620a",
      "reads_sha256": "cd401eada32c6ace6f9d7ba26db78845ea8d743ad637fa0bc71b5c5aa8dfd90b"
+    },
+    {
+     "n": 2,
+     "seconds": 143.8,
+     "bytes": 442699,
+     "sha256": "77d9224b72c3c31f2f24538dc30ddc4a4fb51b867f33e50f256d313b1b6c93e1",
+     "reads_sha256": "cd90ba2c77060e0f4d67090d57e1a9126bda4632db1b06d3ecfd83d9e718c749"
+    },
+    {
+     "n": 3,
+     "seconds": 183.64,
+     "bytes": 563644,
+     "sha256": "120e388be3af0c8cb18c3a241349111cd609ed77ffdc828552bd18fe566f5d2c",
+     "reads_sha256": "a73451e81a1c91d8678f367b98ff62e2695644eec89aba55c8600530abf51214"
+    }
+   ],
+   "whole": {
+    "seconds": 450.538,
+    "bytes": 1276257,
+    "sha256": "702a4e1b7add29657d14676a6226ea3d98b55743cb9c4388adee8f372b99516f",
+    "from": [
+     0,
+     123.089,
+     266.893
+    ]
+   }
+  },
+  {
+   "id": "habakkuk",
+   "title": "Habakkuk",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 155.96,
+     "bytes": 477133,
+     "sha256": "396e3dc52bfc059ce254c60714044292c0dcc6699a5dcb07699480562b5656c0",
+     "reads_sha256": "a73694567f854ab9f3fa76024884ef4d7f1f460264faf153a2a26720c9a6f028"
     }
    ]
   },
