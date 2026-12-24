@@ -4408,8 +4408,32 @@
      "bytes": 477133,
      "sha256": "396e3dc52bfc059ce254c60714044292c0dcc6699a5dcb07699480562b5656c0",
      "reads_sha256": "a73694567f854ab9f3fa76024884ef4d7f1f460264faf153a2a26720c9a6f028"
+    },
+    {
+     "n": 2,
+     "seconds": 197.85,
+     "bytes": 607689,
+     "sha256": "2f8697962d1588cb92cf0f3bf737061956b9a3483fd5bfad47b8c5c7e53379a6",
+     "reads_sha256": "a9b2f4df00cbb2174ff7e72c4dbc8153f79e7d850b23a2b53e1168b83fd1c089"
+    },
+    {
+     "n": 3,
+     "seconds": 169.91,
+     "bytes": 518499,
+     "sha256": "cb95b96b518b5948b7f847a9f460130a41137c860e168f6b7800b847c42b62ac",
+     "reads_sha256": "f80e70a9c73c5b956757911d43023eab127d234e883ba4d479e9bf09782a24ea"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 523.72,
+    "bytes": 1482766,
+    "sha256": "d660ea99f2772aae0304973bfe8632a70d66d4bc2ac74e9ac3ab25a8bb492eb7",
+    "from": [
+     0,
+     155.963,
+     353.814
+    ]
+   }
   },
   {
    "id": "proverbs",
