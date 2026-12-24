@@ -2571,6 +2571,108 @@
      "bytes": 706077,
      "sha256": "1c99dd2a3b5ceb0c63a63b38d9985e829ba7962624ae0580df91aba1b9ccd4df",
      "reads_sha256": "bbe2fa7ea77cca5426be004d474945eb669af7a543c70855deec63b497730565"
+    },
+    {
+     "n": 21,
+     "seconds": 274.03,
+     "bytes": 848305,
+     "sha256": "f82a7534705f477a739e8f6e6a9031dbab6090d723c097827895f89a67ac12d5",
+     "reads_sha256": "ad8096dfd6334ef821f985d78c8df9d5813ea5d22cb567ff91e5abf3ebf67088"
+    },
+    {
+     "n": 22,
+     "seconds": 233.67,
+     "bytes": 726117,
+     "sha256": "e9151de6a5ccb19e82b40ba9f47124ef052474886562ee3ff981a069e9777d0e",
+     "reads_sha256": "c6243d3df78b90a70e4680c679fe18a3627c06982cbc7ea30d1d7e3d32782a70"
+    },
+    {
+     "n": 23,
+     "seconds": 506.68,
+     "bytes": 1586770,
+     "sha256": "c090d41b8e92643d1925076f26a7f27b3db226a329f202681069d585b3d70b0d",
+     "reads_sha256": "65d812baf7fb1b3d7712efe368cde53fa3469d42f0358524c60e21b607a24eb6"
+    },
+    {
+     "n": 24,
+     "seconds": 220.42,
+     "bytes": 681736,
+     "sha256": "a97a2626502ec626e7983fe2e300093f22da2e8f15b79f3a45ae6e1659378c57",
+     "reads_sha256": "b12c7697fa08cab7a87d82e2a4650dcfb2c7cec0636b015194bbdf1295b0ebeb"
+    },
+    {
+     "n": 25,
+     "seconds": 344.42,
+     "bytes": 1070452,
+     "sha256": "6d0c0f655724f56067d81dd4e0abf983b691ee67254aad3ef30253a89b5958e4",
+     "reads_sha256": "d974ea181b1cd3d6e799810a8bd9f7dc0984fd7e1e6809cfbde1f8791945a2fa"
+    }
+   ],
+   "whole": {
+    "seconds": 8149.653,
+    "bytes": 23421023,
+    "sha256": "4464ae6ecbba58fb9fc5638d268ce239ad0fcebaa13bca749758faf8a3a0484a",
+    "from": [
+     0,
+     232.207,
+     512.501,
+     802.156,
+     1248.689,
+     1576.553,
+     1920.511,
+     2191.236,
+     2524.663,
+     2938.293,
+     3342.683,
+     3585.056,
+     3824.551,
+     4099.533,
+     4422.229,
+     4815.713,
+     5056.572,
+     5527.469,
+     5952.832,
+     6341.758,
+     6570.433,
+     6844.459,
+     7078.133,
+     7584.814,
+     7805.235
+    ]
+   }
+  },
+  {
+   "id": "isaiah",
+   "title": "Isaiah",
+   "of": 66,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 280.26,
+     "bytes": 858442,
+     "sha256": "adedbb9b817c996708bbdab4c298b4d2f72270a47d41b0c554f083fc2d69befa",
+     "reads_sha256": "3e7814d39b6b02c5e8c0057a6dd1187b95cb5a1ec5380c6454484201788239d2"
+    },
+    {
+     "n": 2,
+     "seconds": 195.4,
+     "bytes": 596696,
+     "sha256": "18e65f362b9ad5a02ca7bdae3f664393896ac6699a7291165976fbdc81b14250",
+     "reads_sha256": "a0144702a88ab8b6d2466198fd0b85f6beb80e4e27c2dd6ba954180b1ef1018e"
+    },
+    {
+     "n": 3,
+     "seconds": 202.99,
+     "bytes": 617821,
+     "sha256": "83faec97f323fbb2234d07e618ea19fd5e59b8d9a02c32a57fbf4c57ee3b4d0a",
+     "reads_sha256": "c9b89b98fc39c5f808be93b414be066d0736a3af359fbcaef28af70f4134b067"
+    },
+    {
+     "n": 4,
+     "seconds": 68.85,
+     "bytes": 210666,
+     "sha256": "d63bc97022f23246751375b88baccd1e0dade0ba2d4f82699b75faa768a5fd2f",
+     "reads_sha256": "ebcd013b5f4fc808b13bf7106ff01a3065a63850437adbb0f907aa0305a3cc90"
     }
    ]
   },
