@@ -1736,17 +1736,38 @@
      "n": 1,
      "seconds": 226.2,
      "bytes": 697197,
-     "sha256": "065dc3e944889a30297897cbc6c02e36571f2c7554369ac55563d2e27eedc2f0",
      "reads_sha256": "69e4369287baae7acb36d5976bac96d2769b664ab1ae47ce58b92bd926739852"
     },
     {
      "n": 2,
      "seconds": 270.66,
      "bytes": 841431,
-     "sha256": "8caf04f1ba7d85313d0b844166aa20451ae9b013a04e89f27a3699db854424ee",
      "reads_sha256": "3da72610b97510b8088fbf9d817d0bb7a68f07cb1cb53575e539c13269ca27b2"
+    },
+    {
+     "n": 3,
+     "seconds": 175.63,
+     "bytes": 539538,
+     "reads_sha256": "db62e104281705b9445de51d5caa39fdf60a37a01392514a911a9cfc467c356c"
+    },
+    {
+     "n": 4,
+     "seconds": 226.85,
+     "bytes": 702270,
+     "reads_sha256": "5fece09589b0abe377389c8441f18bdd8d337de78a43985dcf60a91df9c82b57"
     }
-   ]
+   ],
+   "whole": {
+    "seconds": 899.329,
+    "bytes": 2573018,
+    "sha256": "83b3f136f658e5b9ef0afc1f47bca7a40ca3e209e4e1f5605cfc71768474179e",
+    "from": [
+     0,
+     226.199,
+     496.854,
+     672.479
+    ]
+   }
   },
   {
    "id": "ezekiel",
